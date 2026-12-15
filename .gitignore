@@ -1,0 +1,15 @@
+# Datasets are downloaded separately (public TabZilla CSVs); do not commit them
+tabzilla_datasets/
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+~$*
